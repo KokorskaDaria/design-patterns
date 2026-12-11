@@ -1,0 +1,58 @@
+
+[
+  {
+    "operation": 3,
+    "latitude": 0,
+    "longitude": 0
+  },
+  {
+    "operation": 3,
+    "latitude": 3,
+    "longitude": 4
+  },
+  {
+    "operation": 1,
+    "port": 0,
+    "weight": 2000
+  },
+  {
+    "operation": 1,
+    "port": 0,
+    "weight": 4000
+  },
+  {
+    "operation": 2,
+    "port": 0,
+    "totalWeightCapacity": 10000,
+    "maxNumberOfAllContainers": 5,
+    "maxNumberOfHeavyContainers": 3,
+    "maxNumberOfRefrigeratedContainers": 2,
+    "maxNumberOfLiquidContainers": 2,
+    "fuelConsumptionPerKM": 10
+  },
+  {
+    "operation": 4,
+    "ship": 0,
+    "container": 0
+  },
+  {
+    "operation": 4,
+    "ship": 0,
+    "container": 1
+  },
+  {
+    "operation": 7,
+    "ship": 0,
+    "fuel": 100000
+  },
+  {
+    "operation": 6,
+    "ship": 0,
+    "port": 1
+  },
+  {
+    "operation": 5,
+    "ship": 0,
+    "container": 0
+  }
+]

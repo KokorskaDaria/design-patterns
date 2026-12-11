@@ -1,0 +1,29 @@
+{
+  "model": "forest",
+  "scaler": "none",
+  "derived_features": false,
+  "selected_features": "all",
+  "metrics_train": {
+    "mae": 7406.616777234181,
+    "rmse": 12843.653004401758,
+    "r2": 0.9725916168407337
+  },
+  "metrics_val": {
+    "mae": 16621.569608610567,
+    "rmse": 24906.120307048302,
+    "r2": 0.901239910421205
+  },
+  "version": "v1",
+  "trained_at": "2026-12-08T17:41:10.355579+00:00",
+  "metrics_test": {
+    "mae": 17371.570358828005,
+    "rmse": 27087.464529712495,
+    "r2": 0.9035873750196068
+  },
+  "library_versions": {
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "joblib": "1.5.3"
+  }
+}

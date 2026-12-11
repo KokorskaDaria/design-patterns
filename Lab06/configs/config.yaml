@@ -1,0 +1,17 @@
+version: v1
+random_state: 42
+selected_features: 15
+rare_threshold: 0.01
+models:
+  dummy: src.models.dummy.create
+  ridge: src.models.ridge.create
+  forest: src.models.forest.create
+scalers:
+  standard: src.scaling.scalers.standard
+  minmax: src.scaling.scalers.minmax
+  none: src.scaling.scalers.identity
+candidates:
+  - [dummy, none]
+  - [ridge, standard]
+  - [ridge, minmax]
+  - [forest, none]

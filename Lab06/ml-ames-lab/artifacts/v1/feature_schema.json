@@ -1,0 +1,147 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "OverallQual": {
+      "maximum": 10,
+      "minimum": 1,
+      "title": "Overallqual",
+      "type": "integer"
+    },
+    "GrLivArea": {
+      "exclusiveMinimum": 0,
+      "title": "Grlivarea",
+      "type": "number"
+    },
+    "FirstFlrSF": {
+      "minimum": 0,
+      "title": "Firstflrsf",
+      "type": "number"
+    },
+    "TotalBsmtSF": {
+      "minimum": 0,
+      "title": "Totalbsmtsf",
+      "type": "number"
+    },
+    "GarageCars": {
+      "minimum": 0,
+      "title": "Garagecars",
+      "type": "number"
+    },
+    "YearBuilt": {
+      "maximum": 2010,
+      "minimum": 1800,
+      "title": "Yearbuilt",
+      "type": "integer"
+    },
+    "YrSold": {
+      "maximum": 2010,
+      "minimum": 2006,
+      "title": "Yrsold",
+      "type": "integer"
+    },
+    "FullBath": {
+      "minimum": 0,
+      "title": "Fullbath",
+      "type": "integer"
+    },
+    "TotRmsAbvGrd": {
+      "minimum": 0,
+      "title": "Totrmsabvgrd",
+      "type": "integer"
+    },
+    "Neighborhood": {
+      "title": "Neighborhood",
+      "type": "string"
+    },
+    "KitchenQual": {
+      "enum": [
+        "Ex",
+        "Gd",
+        "TA",
+        "Fa",
+        "Po"
+      ],
+      "title": "Kitchenqual",
+      "type": "string"
+    },
+    "CentralAir": {
+      "enum": [
+        "Y",
+        "N"
+      ],
+      "title": "Centralair",
+      "type": "string"
+    }
+  },
+  "required": [
+    "OverallQual",
+    "GrLivArea",
+    "FirstFlrSF",
+    "TotalBsmtSF",
+    "GarageCars",
+    "YearBuilt",
+    "YrSold",
+    "FullBath",
+    "TotRmsAbvGrd",
+    "Neighborhood",
+    "KitchenQual",
+    "CentralAir"
+  ],
+  "title": "HouseFeatures",
+  "type": "object",
+  "feature_order": [
+    "OverallQual",
+    "GrLivArea",
+    "FirstFlrSF",
+    "TotalBsmtSF",
+    "GarageCars",
+    "YearBuilt",
+    "YrSold",
+    "FullBath",
+    "TotRmsAbvGrd",
+    "Neighborhood",
+    "KitchenQual",
+    "CentralAir"
+  ],
+  "derived_features": [],
+  "categorical_values": {
+    "Neighborhood": [
+      "Blmngtn",
+      "Blueste",
+      "BrDale",
+      "BrkSide",
+      "ClearCr",
+      "CollgCr",
+      "Crawfor",
+      "Edwards",
+      "Gilbert",
+      "IDOTRR",
+      "MeadowV",
+      "Mitchel",
+      "NAmes",
+      "NPkVill",
+      "NWAmes",
+      "NoRidge",
+      "NridgHt",
+      "OldTown",
+      "Other",
+      "SWISU",
+      "Sawyer",
+      "SawyerW",
+      "Somerst",
+      "StoneBr",
+      "Timber",
+      "Veenker"
+    ],
+    "KitchenQual": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ],
+    "CentralAir": [
+      "N",
+      "Y"
+    ]
+  }
+}

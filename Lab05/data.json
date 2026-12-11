@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Олена",
+    "policy": "full_balance",
+    "initial_balance": 100,
+    "deposits_while_authorized": [500],
+    "deposits_after_logout": [200]
+  },
+  {
+    "name": "Ірина",
+    "policy": "reserve",
+    "initial_balance": 200,
+    "reserve": 500,
+    "deposits_while_authorized": [100, 400],
+    "deposits_after_logout": [100]
+  }
+]
